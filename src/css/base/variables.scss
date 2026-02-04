@@ -1,0 +1,141 @@
+@use "sass:math";
+@use "sass:map";
+
+@function em($pixels, $context: 16) {
+  @return math.div($pixels, $context) * 1em;
+}
+
+$viewports: (
+  small: (
+    min: em(320),
+    max: em(539),
+  ),
+  smallWide: (
+    min: em(540),
+    max: em(767),
+  ),
+  medium: (
+    min: em(768),
+    max: em(1023),
+  ),
+  large: (
+    min: em(1024),
+    max: em(1199),
+  ),
+  xlarge: (
+    min: em(1200),
+    max: em(1399),
+  ),
+  xxlarge: (
+    min: em(1400),
+    max: em(1919),
+  ),
+  xxxlarge: (
+    min: em(1920),
+  ),
+);
+
+$height-up: em(1023);
+
+@mixin small-up {
+  @media screen and (min-width: map.get(map.get($viewports, small), min)) {
+    @content;
+  }
+}
+@mixin small-wide-up {
+  @media screen and (min-width: map.get(map.get($viewports, smallWide), min)) {
+    @content;
+  }
+}
+@mixin medium-up {
+  @media screen and (min-width: map.get(map.get($viewports, medium), min)) {
+    @content;
+  }
+}
+@mixin large-up {
+  @media screen and (min-width: map.get(map.get($viewports, large), min)) {
+    @content;
+  }
+}
+@mixin xlarge-up {
+  @media screen and (min-width: map.get(map.get($viewports, xlarge), min)) {
+    @content;
+  }
+}
+@mixin xxlarge-up {
+  @media screen and (min-width: map.get(map.get($viewports, xxlarge), min)) {
+    @content;
+  }
+}
+@mixin xxxlarge-up {
+  @media screen and (min-width: map.get(map.get($viewports, xxxlarge), min)) {
+    @content;
+  }
+}
+@mixin height-up {
+  @media screen and (min-height: $height-up) {
+    @content;
+  }
+}
+
+@mixin small-only {
+  @media screen and (min-width: map.get(map.get($viewports, small), min)) and (max-width: map.get(map.get($viewports, small), max)) {
+    @content;
+  }
+}
+@mixin small-wide-only {
+  @media screen and (min-width: map.get(map.get($viewports, smallWide), min)) and (max-width: map.get(map.get($viewports, smallWide), max)) {
+    @content;
+  }
+}
+@mixin medium-only {
+  @media screen and (min-width: map.get(map.get($viewports, medium), min)) and (max-width: map.get(map.get($viewports, medium), max)) {
+    @content;
+  }
+}
+@mixin large-only {
+  @media screen and (min-width: map.get(map.get($viewports, large), min)) and (max-width: map.get(map.get($viewports, large), max)) {
+    @content;
+  }
+}
+@mixin xlarge-only {
+  @media screen and (min-width: map.get(map.get($viewports, xlarge), min)) and (max-width: map.get(map.get($viewports, xlarge), max)) {
+    @content;
+  }
+}
+@mixin xxlarge-only {
+  @media screen and (min-width: map.get(map.get($viewports, xxlarge), min)) and (max-width: map.get(map.get($viewports, xxlarge), max)) {
+    @content;
+  }
+}
+
+@mixin small-max {
+  @media screen and (max-width: map.get(map.get($viewports, small), max)) {
+    @content;
+  }
+}
+@mixin small-wide-max {
+  @media screen and (max-width: map.get(map.get($viewports, smallWide), max)) {
+    @content;
+  }
+}
+@mixin medium-max {
+  @media screen and (max-width: map.get(map.get($viewports, medium), max)) {
+    @content;
+  }
+}
+@mixin large-max {
+  @media screen and (max-width: map.get(map.get($viewports, large), max)) {
+    @content;
+  }
+}
+@mixin xlarge-max {
+  @media screen and (max-width: map.get(map.get($viewports, xlarge), max)) {
+    @content;
+  }
+}
+@mixin xxlarge-max {
+  @media screen and (max-width: map.get(map.get($viewports, xxlarge), max)) {
+    @content;
+  }
+}

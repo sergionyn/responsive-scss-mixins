@@ -1,0 +1,22 @@
+{
+  "name": "responsive",
+  "version": "1.0.0",
+  "description": "CSS responsive mixins for adaptive web design",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.23",
+    "cssnano": "^7.1.2",
+    "postcss": "^8.5.6",
+    "sass": "^1.97.2",
+    "vite": "^7.3.1"
+  }
+}

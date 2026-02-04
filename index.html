@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Responsive Mixins</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">CSS Mixins</div>
+            <button class="hamburger">☰</button>
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#docs">Docs</a>
+                <a href="https://github.com/sergionyn">GitHub</a>
+            </nav>
+        </header>
+
+        <main class="main">
+            <section class="hero">
+                <h1>CSS Responsive Mixins</h1>
+                <p>Simple and powerful SCSS mixins for responsive design</p>
+                <div class="buttons">
+                    <a href="https://github.com/sergionyn/adaptive-css-mixins" class="btn btn-primary">View on
+                        GitHub</a>
+                </div>
+            </section>
+
+            <section class="demo" id="demo">
+                <h2>Demo</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Mobile First</h3>
+                        <p>Start with mobile and scale up</p>
+                    </div>
+                    <div class="card">
+                        <h3>Easy to Use</h3>
+                        <p>Simple mixin syntax</p>
+                    </div>
+                    <div class="card">
+                        <h3>Lightweight</h3>
+                        <p>No dependencies required</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="code-example">
+                <h2>Usage Example</h2>
+                <pre><code>.hamburger {
+  display: block;
+
+  @include medium-up {
+    display: none;
+  }
+}</code></pre>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 CSS Responsive Mixins | MIT License</p>
+        </footer>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
